@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B266FF"/>
+      <stop offset="100%" stop-color="#7C2DDB"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D6A8FF"/>
+      <stop offset="100%" stop-color="#9945FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized geometric P -->
+  <path d="M14 8 H38 L52 22 V32 L40 44 H26 V58 L18 58 L14 54 Z" fill="url(#pg)"/>
+  <!-- Folded triangle highlight on top-right of P -->
+  <path d="M38 8 L52 22 L42 22 Z" fill="url(#fold)" opacity="0.85"/>
+  <!-- Inner counter (the hole of the P) -->
+  <path d="M24 18 H36 L42 24 V30 L36 36 H24 Z" fill="#0A0A0A"/>
+  <!-- Orange underline accent -->
+  <rect x="10" y="58" width="28" height="3" rx="1.5" fill="#FF7A45"/>
+</svg>

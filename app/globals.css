@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #9945ff;
+  --green: #14f195;
+  --cyan: #00c2ff;
+  --up: #14f195;
+  --down: #ff4444;
+  --gold: #ffb800;
+  --bg0: #0a0a0a;
+  --bg1: #111111;
+  --bg2: #1a1a1a;
+  --bg3: #222222;
+  --text1: #ffffff;
+  --text2: rgba(255, 255, 255, 0.55);
+  --text3: rgba(255, 255, 255, 0.3);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-p: rgba(153, 69, 255, 0.4);
+}
+
+html,
+body {
+  background: var(--bg0);
+  color: var(--text1);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.font-mono-num {
+  font-family: var(--font-jetbrains), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text2);
+}
+
+.card {
+  background: var(--bg1);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.card-hover:hover {
+  background: var(--bg2);
+  transition: background 150ms ease;
+}
+
+.btn-primary {
+  background: var(--brand);
+  color: white;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background 120ms ease;
+}
+.btn-primary:hover {
+  background: #7b35d4;
+}
+.btn-primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border-p);
+  color: var(--text1);
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background 120ms ease;
+}
+.btn-outline:hover {
+  background: rgba(153, 69, 255, 0.08);
+}
+
+.pill-up {
+  background: rgba(20, 241, 149, 0.13);
+  color: var(--up);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.pill-down {
+  background: rgba(255, 68, 68, 0.13);
+  color: var(--down);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #9945ff 0%, #14f195 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hide scrollbar in some embedded views */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Recharts dark theme */
+.recharts-cartesian-axis-tick text {
+  fill: var(--text2) !important;
+  font-size: 11px;
+}
+
+/* Subtle border + hover interactions */
+.card {
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+.card-hover:hover {
+  border-color: rgba(153, 69, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Brand text utility */
+.text-brand {
+  color: var(--brand);
+}
+
+/* Cell flash on price update — added by Helius websocket handler */
+@keyframes flash-up {
+  0% {
+    background-color: rgba(20, 241, 149, 0.25);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+@keyframes flash-down {
+  0% {
+    background-color: rgba(255, 68, 68, 0.25);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+.flash-up {
+  animation: flash-up 800ms ease-out;
+}
+.flash-down {
+  animation: flash-down 800ms ease-out;
+}
+
+/* Wallet adapter — match design system */
+.wallet-adapter-button-trigger {
+  background: var(--brand) !important;
+  font-family: var(--font-inter) !important;
+  font-weight: 500 !important;
+}
+.wallet-adapter-button-trigger:hover {
+  background: #7b35d4 !important;
+}
+.wallet-adapter-modal-wrapper {
+  background: var(--bg1) !important;
+  border: 1px solid var(--border) !important;
+}

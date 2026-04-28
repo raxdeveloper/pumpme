@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon-creator-avatar.svg" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <!-- Theme color for Safari status bar -->
+    <meta name="theme-color" content="#090808" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <title>Creator.fun | Launch Solana Coins Instantly</title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Trade, create, and earn on Creator.fun. Launch your Solana coins instantly and earn millions in creator rewards for sharing your token to the world."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://creator.fun" />
+
+    <!-- Open Graph / Link Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Creator.fun" />
+    <meta
+      property="og:title"
+      content="24/7 Solana Trading Platform & Token Launchpad"
+    />
+    <meta
+      property="og:description"
+      content="Creator.fun | Launch Solana Coins Instantly"
+    />
+    <meta
+      property="og:image"
+      content="https://creator.fun/og-image-1920x1080.png"
+    />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:type" content="image/png" />
+    <meta
+      property="og:image"
+      content="https://creator.fun/og-image-1080x1080.png"
+    />
+    <meta property="og:image:width" content="1080" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:url" content="https://creator.fun" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="24/7 Solana Trading Platform & Token Launchpad"
+    />
+    <meta
+      name="twitter:description"
+      content="Creator.fun | Launch Solana Coins Instantly"
+    />
+    <meta
+      name="twitter:image"
+      content="https://creator.fun/og-image-1920x1080.png"
+    />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5HTC8RRCJL"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-5HTC8RRCJL");
+    </script>
+    <!-- heap analytics -->
+    <script type="text/javascript">
+      ((window.heapReadyCb = window.heapReadyCb || []),
+        (window.heap = window.heap || []),
+        (heap.load = function (e, t) {
+          ((window.heap.envId = e),
+            (window.heap.clientConfig = t = t || {}),
+            (window.heap.clientConfig.shouldFetchServerConfig = !1));
+          var a = document.createElement("script");
+          ((a.type = "text/javascript"),
+            (a.async = !0),
+            (a.src =
+              "https://cdn.us.heap-api.com/config/" + e + "/heap_config.js"));
+          var r = document.getElementsByTagName("script")[0];
+          r.parentNode.insertBefore(a, r);
+          var n = [
+              "init",
+              "startTracking",
+              "stopTracking",
+              "track",
+              "resetIdentity",
+              "identify",
+              "getSessionId",
+              "getUserId",
+              "getIdentity",
+              "addUserProperties",
+              "addEventProperties",
+              "removeEventProperty",
+              "clearEventProperties",
+              "addAccountProperties",
+              "addAdapter",
+              "addTransformer",
+              "addTransformerFn",
+              "onReady",
+              "addPageviewProperties",
+              "removePageviewProperty",
+              "clearPageviewProperties",
+              "trackPageview",
+            ],
+            i = function (e) {
+              return function () {
+                var t = Array.prototype.slice.call(arguments, 0);
+                window.heapReadyCb.push({
+                  name: e,
+                  fn: function () {
+                    heap[e] && heap[e].apply(heap, t);
+                  },
+                });
+              };
+            };
+          for (var p = 0; p < n.length; p++) heap[n[p]] = i(n[p]);
+        }));
+      heap.load("4002273104");
+    </script>
+    <script type="module" crossorigin src="/assets/index-CNQW1vC4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bkr7bXI5.css">
+  </head>
+  <body class="bg-[#090808] text-white font-sans">
+    <div id="app"></div>
+    <div id="portal"></div>
+  </body>
+</html>

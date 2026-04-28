@@ -1,0 +1,34 @@
+# deps
+/node_modules
+.pnp
+.pnp.js
+
+# next
+/.next/
+/out/
+next-env.d.ts
+
+# anchor / rust
+/target
+/programs/pump_me/target
+/programs/pump_me/.anchor
+/programs/pump_me/test-ledger
+.anchor/
+
+# env
+.env
+.env.local
+.env*.local
+oracle.json
+*.keypair.json
+
+# misc
+.DS_Store
+*.log
+.vercel
+
+# tests
+coverage/
+
+# typescript
+*.tsbuildinfo

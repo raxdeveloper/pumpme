@@ -1,0 +1,139 @@
+{
+  "address": "PumpMe1111111111111111111111111111111111111",
+  "metadata": {
+    "name": "pump_me",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "pumpme.tech — AI-scored creator tokens. Run `anchor build` to regenerate this IDL with all instructions."
+  },
+  "instructions": [
+    {
+      "name": "create_profile",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 1],
+      "accounts": [
+        { "name": "creator", "writable": true, "signer": true },
+        { "name": "profile", "writable": true },
+        { "name": "bonding_curve", "writable": true },
+        { "name": "token_mint", "writable": true },
+        { "name": "token_program" },
+        { "name": "system_program" }
+      ],
+      "args": [
+        { "name": "handle", "type": "string" },
+        { "name": "x_handle_hash", "type": { "array": ["u8", 32] } }
+      ]
+    },
+    {
+      "name": "buy",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 2],
+      "accounts": [
+        { "name": "buyer", "writable": true, "signer": true },
+        { "name": "profile", "writable": true },
+        { "name": "bonding_curve", "writable": true },
+        { "name": "token_mint", "writable": true },
+        { "name": "buyer_ata", "writable": true },
+        { "name": "token_program" },
+        { "name": "associated_token_program" },
+        { "name": "system_program" }
+      ],
+      "args": [
+        { "name": "sol_amount", "type": "u64" },
+        { "name": "min_tokens_out", "type": "u64" }
+      ]
+    },
+    {
+      "name": "sell",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 3],
+      "accounts": [
+        { "name": "seller", "writable": true, "signer": true },
+        { "name": "profile", "writable": true },
+        { "name": "bonding_curve", "writable": true },
+        { "name": "token_mint", "writable": true },
+        { "name": "seller_ata", "writable": true },
+        { "name": "token_program" },
+        { "name": "system_program" }
+      ],
+      "args": [
+        { "name": "token_amount", "type": "u64" },
+        { "name": "min_sol_out", "type": "u64" }
+      ]
+    },
+    {
+      "name": "create_challenge",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 4],
+      "accounts": [
+        { "name": "creator", "writable": true, "signer": true },
+        { "name": "profile", "writable": true },
+        { "name": "challenge", "writable": true },
+        { "name": "system_program" }
+      ],
+      "args": [
+        { "name": "id", "type": "u64" },
+        { "name": "title", "type": "string" },
+        { "name": "description", "type": "string" },
+        { "name": "reward_bps", "type": "u16" },
+        { "name": "deadline_hours", "type": "u32" }
+      ]
+    },
+    {
+      "name": "stake_prediction",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 5],
+      "accounts": [
+        { "name": "staker", "writable": true, "signer": true },
+        { "name": "challenge", "writable": true },
+        { "name": "stake", "writable": true },
+        { "name": "system_program" }
+      ],
+      "args": [
+        { "name": "side", "type": "bool" },
+        { "name": "amount", "type": "u64" }
+      ]
+    },
+    {
+      "name": "resolve_challenge",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 6],
+      "accounts": [
+        { "name": "authority", "writable": true, "signer": true },
+        { "name": "config" },
+        { "name": "challenge", "writable": true },
+        { "name": "profile", "writable": true },
+        { "name": "bonding_curve", "writable": true },
+        { "name": "instructions_sysvar" }
+      ],
+      "args": [
+        { "name": "completed", "type": "bool" },
+        { "name": "confidence", "type": "u8" },
+        { "name": "oracle_sig", "type": { "array": ["u8", 64] } }
+      ]
+    },
+    {
+      "name": "update_momentum",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 7],
+      "accounts": [
+        { "name": "authority", "writable": true, "signer": true },
+        { "name": "config" },
+        { "name": "profile", "writable": true },
+        { "name": "instructions_sysvar" }
+      ],
+      "args": [
+        { "name": "score", "type": "u8" },
+        { "name": "oracle_sig", "type": { "array": ["u8", 64] } }
+      ]
+    },
+    {
+      "name": "claim_prediction",
+      "discriminator": [0, 0, 0, 0, 0, 0, 0, 8],
+      "accounts": [
+        { "name": "staker", "writable": true, "signer": true },
+        { "name": "challenge" },
+        { "name": "stake", "writable": true },
+        { "name": "system_program" }
+      ],
+      "args": []
+    }
+  ],
+  "accounts": [],
+  "events": [],
+  "errors": [],
+  "types": []
+}
